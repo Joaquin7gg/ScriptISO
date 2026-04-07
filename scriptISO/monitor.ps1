@@ -1,3 +1,4 @@
+```PowerShell
 while ($true) {
     $ram = Get-CimInstance Win32_OperatingSystem
     $disco = Get-WmiObject Win32_LogicalDisk -Filter "DeviceID='C:'"
@@ -8,3 +9,4 @@ while ($true) {
     Start-Sleep 5
     Clear-Host
 }
+```
